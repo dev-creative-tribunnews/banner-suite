@@ -4,6 +4,13 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+
 #banner {
   width: 160px;
   height: 600px;
@@ -13,7 +20,7 @@
   overflow: hidden;
   align-items: center;
   justify-content: center;
-  border: gainsboro solid 1px;
+  /* border: gainsboro solid 1px; */
   font-family: Arial, Helvetica, sans-serif;
   color: green;
 }

@@ -1,0 +1,24 @@
+{
+  "name": "banner-suite",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/dev-creative-tribunnews/banner-suite#readme",
+  "bugs": {
+    "url": "https://github.com/dev-creative-tribunnews/banner-suite/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dev-creative-tribunnews/banner-suite.git"
+  },
+  "license": "ISC",
+  "author": "dev-creative-tribunnews",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
+}

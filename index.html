@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banner Suite Showcase</title>
+    <link rel="shortcut icon" href="t-logos.svg" type="image/x-icon">
+    <link rel="stylesheet" href="./output.css">
+</head>
+
+<body class="p-10">
+    <section id="banner-grid"
+        class="grid grid-cols-[repeat(auto-fill,4px)] auto-rows-[4px] grid-flow-dense content-start">
+
+        <div class="m-[10px]" data-w="160" data-h="600">
+            <iframe class="block w-full h-full border border-slate-200 rounded-xl" src="./160x600/index.html"></iframe>
+        </div>
+
+        <div class="m-[10px]" data-w="300" data-h="250">
+            <iframe class="block w-full h-full border-0 rounded-xl" src="./300x250/index.html"></iframe>
+        </div>
+
+        <div class="m-[10px]" data-w="728" data-h="90">
+            <iframe class="block w-full h-full border-0 rounded-xl" src="./728x90/index.html"></iframe>
+        </div>
+
+
+    </section>
+
+    <script>
+        const UNIT = 4;
+        const GAP = 20;
+
+        document.querySelectorAll('#banner-grid > [data-w]').forEach(item => {
+            const w = parseInt(item.dataset.w, 10);
+            const h = parseInt(item.dataset.h, 10);
+            item.style.gridColumn = `span ${Math.ceil((w + GAP) / UNIT)}`;
+            item.style.gridRow = `span ${Math.ceil((h + GAP) / UNIT)}`;
+        });
+
+        function reloadIframe(el) {
+            const iframe = el.querySelector('iframe');
+            if (iframe) iframe.src = iframe.src;
+        }
+    </script>
+</body>
+
+</html>
