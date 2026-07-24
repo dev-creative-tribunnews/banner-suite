@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="ad.size" content="width=970,height=250">
+    <title>970x250 - Master HTML Animation Banner</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <!-- <link rel="stylesheet" href="./style.min.css"> -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap"
+        rel="stylesheet">
+
+    <script type="text/javascript">
+        var clickTag = "https://tribunnews.com";
+    </script>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Google Sans Flex", system-ui;
+        }
+
+        #ad-container {
+            width: 970px;
+            height: 250px;
+            position: relative;
+            overflow: hidden;
+            box-sizing: border-box;
+
+            border: 1px solid #27272a;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="ad-container"
+        class="bg-linear-to-r from-blue-950 via-sky-600 to-sky-950 cursor-pointer flex flex-row relative"
+        onclick="window.open(window.clickTag, '_blank')">
+
+
+        <div class=" w-full flex flex-col gap-5 p-5">
+            <div class="flex flex-col">
+                <div class="flex relative ">
+                    <div class="w-[14px] h-[14px] bg-red-500 absolute translate-y-1.5"></div>
+                    <p class="ml-0.5 text-lg text-white font-bold scale-y-75">CURREN</p>
+                </div>
+                <p class="-mt-2 text-[8px] tracking-[5px] text-white">CHRONOGRAPH</p>
+            </div>
+
+            <div class="flex flex-col">
+                <p
+                    class="text-5xl text-nowrap font-bold italic bg-linear-to-b from-sky-500 to-white to-80% text-transparent bg-clip-text">
+                    NEW ARRIVAL</p>
+                <p class="text-white text-xl font-medium italic -mt-1">Web Banner Design</p>
+            </div>
+
+            <div class=" w-full">
+                <button
+                    class="inline-flex flex-row space-x-2 items-center bg-linear-to-b from-sky-500 from-50% to-white py-0.5 px-0.5 rounded-full text-sm font-medium scale-x-90">
+                    <p class="ml-2">SHOP NOW</p>
+                    <div
+                        class="bg-linear-to-r from-sky-500 to-white aspect-square flex justify-center items-center w-[30px] rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" class="size-4">
+                            <path fill-rule="evenodd"
+                                d="M2 8c0 .414.336.75.75.75h8.69l-1.22 1.22a.75.75 0 1 0 1.06 1.06l2.5-2.5a.75.75 0 0 0 0-1.06l-2.5-2.5a.75.75 0 1 0-1.06 1.06l1.22 1.22H2.75A.75.75 0 0 0 2 8Z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                </button>
+            </div>
+        </div>
+
+        <div class=" flex justify-center items-end  p-5 w-full">
+            <img src="./assets/watch.png" alt="" class="h-[260px] w-[260px]  object-cover pt-5" width="400"
+                height="400">
+        </div>
+        <div class=" w-full"></div>
+
+    </div>
+
+    <script src="gsap.min.js"></script>
+    <script src="gsap-package/spit-type.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
